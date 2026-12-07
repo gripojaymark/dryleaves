@@ -1,0 +1,7 @@
+names:
+- Dry Leaves
+- Normal Leaves
+path: C:\Users\user\dryleaves\Dry Leaves Model.v2i.yolo26
+test: test/images
+train: train/images
+val: valid/images

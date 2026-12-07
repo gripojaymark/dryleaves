@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Dry Leaves', 'Normal Leaves']
+
+roboflow:
+  workspace: jaymarks-workspace
+  project: dry-leaves-model-2n9ll-2z0f4
+  version: 2
+  license: Public Domain
+  url: https://universe.roboflow.com/jaymarks-workspace/dry-leaves-model-2n9ll-2z0f4/dataset/2
